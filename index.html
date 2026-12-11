@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>غرفة الفريق</title>
+<meta name="theme-color" content="#f0f2f5" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="description" content="غرفة واحدة تجمع مساعدينك: Gemini وGPT وNemotron وGemma وMuse." />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAE0ElEQVR4nO3dXXLTWBSFUSfVcyRz6TzSc4FRph/AFWPkWP/SOXutRwqESzrfvZLjcl4uZ/Pj+8fRL4GNvb2/HP0Sro59IYadq4Oi2P8/NfQ8s2MM+wVg8JlqhxC2D8Dgs9SGIWwXgMFnbRuEsH4ABp+trRjC61oHulwuhp99rDhn65Rk8DnKwt1g+Q5g+DnSwvlbFoDh5wwWzOH8AAw/ZzJzHucFYPg5oxlzOT0Aw8+ZTZzPaQEYfiqYMKfjAzD8VDJyXscFYPipaMTcPg/A8FPZk/ld96MQUMzXAVj96eCLOX4cgOGnkwfz7BaIaMMBWP3paGCu7QBE+zsAqz+d3c23HYBofwZg9SfBzZzbAYj2GYDVnyS/590OQDQBEO3XV0q4/SGUHYBoAiCaAIgmAKK9egAmmR2AaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCi/XP0CzjSx7d/j34Jp/Hy87+jX8Ih4gIw9MNuz0tSDDEBGPzxrucqIYT2ARj8+RJCaP0QbPjX0fk8ttwBOl+wo3TdDdrtAIZ/W93Ob6sAul2cs+p0nlsFAFO1CaDTqlRBl/PdIoAuF6OaDue9RQAwV/kAOqxClVU//+UDgCVKB1B99emi8nUoHQAsJQCilQ2g8rbbUdXrUTYAWIMAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgtvxhrTfdfBLXWh76qHbcrATzw6BvQrn8+d7CqHbc7t0ADxnz935yvCKx23AQCuDNlUDr/3RQCIJoAbpzp9uPI4yYRANEEQDQBEE0AN+a8Vz7m31Q7bhIBEE0Ad6askJ3/bgoBDOh4W2P4h/ks0AOPfivi0kGqdtzuBPDEVgNU7bhduQUimgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgWtkAfL3HuVS9HmUDgDUIgGilA6i67XZT+TqUDgCWKh9A5dWng+rnv3wAsESLAKqvQlV1OO8tArhcelyMSrqc7zYBwBytAuiyKp1dp/PcKoDLpdfFOaNu57flN8P51aDr6zb4V+12gFtdL9reOp/HljvALbvBfJ0H/6p9AFdCGC9h8K9iAri6vbhi+JQ09LfiArg1dNGXRJE6RJW1fgjek+GvSQB3/Pb1LAIgmgAWsvrXJoAFDH99AiCaAGay+vcggBkMfx8CIJoAJrL69yKACQx/PwIYMDTohr8nARBNACNY/fsSwBOGvzcBEE0AX7D69yeABwx/BgEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARHu9vL2/HP0i4Ch2AKIJgGgCIJoAiPYrAA/CJHp7f7EDEE0ARPsMwG0QSX7Pux2AaH8GYBcgwc2c2wGI9ncAdgE6u5tvOwDRhgOwC9DRwFzbAYj2OAC7AJ08mOevdwAR0MEXc+wWiGjPA7ALUNmT+R23A4iAikbM7fhbIBFQych5nfYMIAIqmDCn0x+CRcCZTZzPee8CiYAzmjGX898GFQFnMnMel/0cQAScwYI5XP6DMBFwpIXzt+7w/vj+serx4JGVFt51PwphN2APK87ZdgNrN2BtGyyw26/YQmCpDe8s9rtlEQJT7XBLvf89uxB4ZsdnyWMfWsXA1UFvoPwPbSBe1X41knMAAAAASUVORK5CYII=" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="غرفة الفريق" />
+<meta name="mobile-web-app-capable" content="yes" />
+<style>
+:root{
+  --wa-green:#00a884; --wa-out:#d9fdd3; --wa-in:#fff; --wa-bar:#f0f2f5;
+  --wa-wall:#efeae2; --wa-ink:#111b21; --wa-muted:#667781;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{
+  background:#efeae2; color:var(--wa-ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;
+  font-size:15px; line-height:21px;
+  -webkit-text-size-adjust:100%;
+}
+button{font:inherit}
+.app{
+  max-width:560px; margin:0 auto; height:100vh; height:100dvh;
+  display:flex; flex-direction:column; background:var(--wa-wall);
+  padding-bottom:env(safe-area-inset-bottom);
+}
+/* header */
+.wa-head{display:flex;align-items:center;gap:10px;padding:8px 10px;background:var(--wa-bar);border-bottom:1px solid rgba(17,27,33,.08);flex:none;padding-top:calc(8px + env(safe-area-inset-top))}
+.wa-avatar{width:40px;height:40px;flex:none;border:0;border-radius:50%;background:linear-gradient(160deg,#25d366,#00a884);color:#fff;font-size:18px;font-weight:700;cursor:pointer}
+.wa-head-text{flex:1 1 auto;min-width:0;text-align:start;display:flex;flex-direction:column;gap:2px}
+.wa-head-btn{border:0;background:transparent;padding:0;cursor:pointer;font:inherit}
+.wa-title{margin:0;font-size:16px;line-height:21px;font-weight:600}
+.wa-members{font-size:12px;line-height:16px;color:var(--wa-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wa-icon{width:40px;height:40px;flex:none;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;color:#54656f;cursor:pointer}
+.wa-icon:hover{background:rgba(17,27,33,.06)}
+.wa-menu-wrap{position:relative;flex:none}
+.wa-menu{position:absolute;top:44px;inset-inline-end:0;z-index:9;min-width:170px;padding:6px 0;border-radius:10px;background:#fff;box-shadow:0 4px 16px rgba(11,20,26,.18);display:flex;flex-direction:column}
+.wa-menu[hidden]{display:none}
+.wa-menu button{border:0;background:transparent;text-align:start;padding:10px 16px;font-size:14px;color:var(--wa-ink);cursor:pointer}
+.wa-menu button:hover{background:#f5f6f6}
+/* screens */
+.wa-screen{display:flex;flex-direction:column;min-height:0;flex:1 1 auto}
+.wa-thread-wrap{position:relative;flex:1 1 auto;min-height:0;background:var(--wa-wall)}
+.wa-doodle{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wa-thread{position:absolute;inset:0;overflow-y:auto;padding:12px 10px 8px;-webkit-overflow-scrolling:touch}
+.wa-system{max-width:86%;margin:0 auto 10px;padding:6px 12px;border-radius:8px;background:rgba(255,255,255,.92);box-shadow:0 1px .5px rgba(11,20,26,.13);color:#54656f;font-size:12.5px;line-height:18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.wa-system-btn{border:0;background:transparent;padding:0;color:#027eb5;font-weight:600;cursor:pointer}
+.wa-row{display:flex;align-items:flex-start;gap:6px;margin-bottom:6px}
+.wa-row-out{justify-content:flex-start}
+.wa-row-in{justify-content:flex-end}
+.wa-row-in .wa-dot-avatar{order:1}
+.wa-dot-avatar{width:26px;height:26px;flex:none;margin-top:2px;border-radius:50%;color:#fff;font-size:12px;font-weight:700;line-height:26px;text-align:center}
+.wa-bubble{position:relative;max-width:80%;padding:6px 9px 4px;border-radius:8px;box-shadow:0 1px .5px rgba(11,20,26,.13);display:flex;flex-direction:column}
+.wa-out{background:var(--wa-out);border-top-right-radius:0}
+.wa-out::after{content:"";position:absolute;top:0;right:-7px;width:8px;height:12px;background:var(--wa-out);clip-path:polygon(0 0,0 100%,100% 0)}
+.wa-in{background:var(--wa-in);border-top-left-radius:0}
+.wa-in::before{content:"";position:absolute;top:0;left:-7px;width:8px;height:12px;background:var(--wa-in);clip-path:polygon(100% 0,100% 100%,0 0)}
+.wa-sender{font-size:12.5px;line-height:17px;font-weight:600;margin-bottom:1px}
+.wa-text{font-size:14.5px;line-height:21px;white-space:pre-wrap;overflow-wrap:anywhere}
+.wa-text.is-error{color:#b3261e}
+.wa-text.is-pending{color:var(--wa-muted);animation:wa-pulse 1.2s ease-in-out infinite}
+@keyframes wa-pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@media (prefers-reduced-motion: reduce){.wa-text.is-pending{animation:none}}
+.wa-meta{align-self:flex-end;margin-top:-2px;display:inline-flex;align-items:center;gap:3px;font-size:11px;line-height:15px;color:var(--wa-muted);white-space:nowrap}
+.wa-ticks{color:var(--wa-muted)}
+.wa-ticks.is-read{color:#53bdeb}
+/* chips */
+.wa-chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px 4px;background:var(--wa-bar);border-top:1px solid rgba(17,27,33,.06);flex:none}
+.wa-chip{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:4px 11px;border:1px solid #d1d7db;border-radius:999px;background:#fff;color:#3b4a54;font-size:12.5px;cursor:pointer}
+.wa-chip:hover{background:#f5f6f6}
+.wa-chip:focus-visible{outline:2px solid var(--wa-green);outline-offset:2px}
+.wa-chip[disabled]{opacity:.45;cursor:not-allowed}
+.wa-chip-dot{width:7px;height:7px;border-radius:50%;flex:none}
+.wa-chip-all{border-color:var(--wa-green);color:#008069;font-weight:600}
+
+.wa-hint{margin:0;padding:4px 12px 6px;background:var(--wa-bar);color:#b3261e;font-size:12px;line-height:17px}
+.wa-hint[hidden]{display:none}
+/* composer */
+.wa-composer{display:flex;align-items:flex-end;gap:6px;padding:6px 8px 8px;background:var(--wa-bar);flex:none}
+.wa-input{flex:1 1 auto;min-width:0;min-height:40px;max-height:120px;padding:9px 14px;border:0;border-radius:20px;background:#fff;color:var(--wa-ink);font:inherit;font-size:14.5px;line-height:21px;resize:none}
+.wa-input::placeholder{color:#8696a0}
+.wa-at{color:#54656f}
+.wa-send{width:44px;height:44px;flex:none;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:var(--wa-green);color:#fff;cursor:pointer}
+.wa-send:disabled{background:#e3e6e8;color:#a3adb3;cursor:not-allowed}
+/* settings */
+.wa-settings{flex:1 1 auto;overflow-y:auto;padding:14px 14px 24px;background:#fff;display:flex;flex-direction:column;gap:2px}
+.wa-settings[hidden]{display:none}
+.wa-settings-lead{margin:0 0 14px;font-size:13px;line-height:19px;color:var(--wa-muted)}
+.wa-field{display:flex;flex-direction:column;gap:6px;margin-bottom:2px}
+.wa-field label{font-size:13px;font-weight:600;color:#3b4a54}
+.wa-field input{width:100%;padding:11px 12px;border:1px solid #d1d7db;border-radius:10px;background:#fff;font:inherit;font-size:14px;direction:ltr;text-align:left}
+.wa-field input:focus-visible{outline:2px solid rgba(0,168,132,.5);outline-offset:0}
+.wa-help{margin:4px 0 14px;font-size:12px;line-height:18px;color:var(--wa-muted)}
+.wa-help a{color:#027eb5}
+.wa-state{margin:6px 0 10px;font-size:12px;line-height:18px;color:#54656f}
+.wa-settings-note{margin:0;font-size:12px;line-height:18px;color:#8696a0}
+.wa-foot{margin:0;padding:8px 12px;background:var(--wa-bar);border-top:1px solid rgba(17,27,33,.06);color:var(--wa-muted);font-size:11.5px;line-height:17px;flex:none}
+[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="wa-head" id="chatHead">
+    <button type="button" class="wa-avatar" id="openInfo" aria-label="بيانات الغرفة والإعدادات">ف</button>
+    <button type="button" class="wa-head-text wa-head-btn" id="openInfo2">
+      <span class="wa-title">غرفة الفريق</span>
+      <span class="wa-members">أنت، Gemini، GPT، Nemotron، Gemma، Muse، Omni، Flint وLite</span>
+    </button>
+    <div class="wa-menu-wrap">
+      <button type="button" class="wa-icon" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="5" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="19" r="1.8" fill="currentColor"/></svg>
+      </button>
+      <div class="wa-menu" id="menu" role="menu" hidden>
+        <button type="button" role="menuitem" id="menuSettings">الإعدادات</button>
+        <button type="button" role="menuitem" id="menuClear">امسح المحادثة</button>
+      </div>
+    </div>
+  </header>
+
+  <header class="wa-head" id="setHead" hidden>
+    <button type="button" class="wa-icon" id="backBtn" aria-label="رجوع">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="wa-head-text"><p class="wa-title">إعدادات الغرفة</p></div>
+  </header>
+
+  <div class="wa-screen" id="chatScreen">
+    <div class="wa-thread-wrap">
+      <svg class="wa-doodle" aria-hidden="true">
+        <defs>
+          <pattern id="wa-doodle-pattern" width="180" height="180" patternUnits="userSpaceOnUse">
+            <g fill="none" stroke="rgba(17,27,33,.05)" stroke-width="2" stroke-linecap="round">
+              <path d="M22 34c5-8 15-4 15 3s-10 9-15 14c-5-5-15-7-15-14s10-11 15-3z"/>
+              <circle cx="128" cy="30" r="9"/>
+              <path d="M60 96c7-9 16 0 9 7s-16 2-9-7z"/>
+              <path d="M132 120h22M132 128h12"/>
+              <path d="M44 150c9-7 18 2 9 9"/>
+              <circle cx="92" cy="20" r="3"/>
+              <path d="M104 74l9 9-9 9-9-9z"/>
+              <path d="M18 78c7 0 7 11 14 11"/>
+              <path d="M150 60c0-6 8-6 8 0s-8 6-8 0z"/>
+            </g>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#wa-doodle-pattern)"/>
+      </svg>
+      <div class="wa-thread" id="thread" aria-live="polite"></div>
+    </div>
+
+    <div class="wa-chips" id="chips" role="group" aria-label="نادي حد من الفريق"></div>
+    <p class="wa-hint" id="hint" role="status" hidden>اكتب @gemini أو @gpt جوه الرسالة، أو اضغط على شيب فوق.</p>
+
+    <div class="wa-composer">
+      <button type="button" class="wa-icon wa-at" id="atBtn" aria-label="ابدأ بمنشن">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.6 7.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <textarea id="input" class="wa-input" rows="1" dir="auto" placeholder="اكتب رسالة" aria-label="رسالتك"></textarea>
+      <button type="button" class="wa-send" id="sendBtn" aria-label="إرسال" disabled>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 20L4 12l16-8-3.5 8L20 20z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="wa-screen wa-settings" id="setScreen" hidden>
+    <p class="wa-settings-lead">المفاتيح بتاعتك، وهي متخزنة على التليفون ده بس.</p>
+    <div class="wa-field"><label for="kGemini">مفتاح Gemini</label><input id="kGemini" type="password" autocomplete="off" spellcheck="false" placeholder="AIza..." /></div>
+    <p class="wa-help">من <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>، مجاني.</p>
+    <div class="wa-field"><label for="kGroq">مفتاح Groq</label><input id="kGroq" type="password" autocomplete="off" spellcheck="false" placeholder="gsk_..." /></div>
+    <p class="wa-help">من <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>، مجاني من غير كارت.</p>
+    <div class="wa-field"><label for="kOpen">مفتاح OpenRouter</label><input id="kOpen" type="password" autocomplete="off" spellcheck="false" placeholder="sk-or-v1-..." /></div>
+    <p class="wa-help">من <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a>، مفتاح واحد بيشغل Nemotron وGemma وMuse.</p>
+    <p class="wa-state" id="keyState" role="status"></p>
+    <p class="wa-settings-note">Claude وManus مكانهم في الغرفة بس مش بيردوا، محتاجين رصيد مدفوع في حسابهم.</p>
+  </div>
+
+  <p class="wa-foot">الموديلات: Gemini <bdi>gemini-3.8-flash</bdi>، وGPT <bdi>openai/gpt-oss-120b</bdi> على Groq، وNemotron وGemma وMuse وOmni وFlint وLite من OpenRouter المجاني (حد يومي حوالي ٥٠ رسالة).</p>
+</div>
+<script src="app.js?v=3"></script>
+</body>
+</html>
